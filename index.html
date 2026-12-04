@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction to HTMl</title>
+</head>
+<body>
+    <style>
+         header{
+          width: 100%;
+          height:100%;
+          display: flex;
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        nav ul li{
+            padding: 10px;
+            margin: 10px;
+        }
+        nav ul li{
+            text-decoration: none;
+            font-size: 20px;
+        }
+        nav ul li a{
+            text-decoration: none;
+        }
+    </style>
+    <header>
+        <img 
+  src="download.jpeg" 
+  alt="logo" 
+  style="width: 150px; height: 90px; object-fit: cover; border-radius: 16px;">
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                 <li><a href="#about">About</a></li>
+                 <li><a href="#service">Services</a></li>
+                 <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="home">
+    <h1>Welcome to my Home page</h1>
+    <p>This is some paragraph text </p>
+    <a href="about.html">Go to About me</a>
+    <br><br>
+    <img src="download.jpeg" alt="image">
+    <br><br>
+    <audio src="videoplayback.weba" controls></audio>
+    <br><br>
+    <video src="South west nigeria (1).mp4" width="640" controls>Video</video>
+    </section>
+    <section id="about">
+    <h1>This is an About page</h1>
+    <table border="1">
+        <tr>
+            <th>S/N</th>
+            <th>Name</th>
+            <th>Matric No</th>
+            <th>Department</th>
+
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Ayo</td>
+            <td>26/1972</td>
+            <td>Software Engineering</td>
+            
+        </tr>
+        <tr>
+        <td>2</td>
+            <td>Tolu</td>
+            <td>26/0107</td>
+            <td>Software Engineering</td>
+        </tr>
+         <tr>
+        <td>3</td>
+            <td>Gbolu</td>
+            <td>26/2125</td>
+            <td>Software Engineering</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Ozzy</td>
+            <td>26/0070</td>
+            <td>Software Engineering</td>
+        </tr>
+    </table>
+    </section>
+     <section id="service">
+    <h1>This is the service page</h1>
+ <form>
+        <h1> HTML FORMS</h1>
+        Name: <input type="text" placeholder="Enter your name"><br><br>
+        Email:<input required type="email" placeholder="Enter your email"><br><br>
+        Password: <input required type="text" placeholder="Enter your Password"><br><br>
+        <input type="checkbox">SSCE <br><br>
+        <input type="checkbox">BSC <br><br>
+        <input type="checkbox">MSC <br><br>
+        <input type="checkbox">PHD <br><br>
+        <input type="file"> <br><br>
+        <input type="range"> <br><br>
+        <input type="radio" name="gender"> Male<br><br>
+        <input type="radio" name="gender"> Female<br><br>
+        <textarea placeholder="Enter your feedbacks""></textarea><br> <br>
+        <input type="submit">
+
+    </form>    
+</section>
+      <section id="contact">
+        <h1>This is the Contact page</h1>
+            <div class="contact-grid">
+            <article class="contact-card featured">
+                <p class="contact-eyebrow">Quick order line</p>
+                <h3>Call or WhatsApp us directly</h3>
+                <div class="contact-links-row">
+                    <a href="tel:+2349014610141">+234 901 461 0141</a>
+                    <span class="phone-separator">•</span>
+                    <a href="tel:+2348035107911">+234 803 510 7911</a>
+                </div>
+                <div class="contact-actions-row">
+                    <a class="contact-action primary" href="https://wa.me/2349014610141?text=This%20is%20BU-COS-107%20CLASS." target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-whatsapp" style="margin-right: 6px;"></i> WhatsApp
+                    </a>
+                    </div>
+    </section>
+
+     <footer>
+        <div class="footer-content">
+            <p>&copy; 2026. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
